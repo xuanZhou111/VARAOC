@@ -1,2 +1,2 @@
 # VARAOC
-This is the repository for VARAOC
+Code and data will be available soon! 
